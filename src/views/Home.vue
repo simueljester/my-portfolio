@@ -19,8 +19,8 @@
         alt="Jester"
         class="w-48 h-48 md:w-64 md:h-64 rounded-full object-cover
         bg-gradient-to-br from-emerald-600 to-slate-200
-        dark:from-emerald-400 dark:to-slate-300
-        border-4 border-emerald-300  dark:border-green-500"
+        dark:from-gray-800 dark:to-slate-300
+        border-4 border-emerald-300 dark:border-gray-800"
 
       />
     </div>
